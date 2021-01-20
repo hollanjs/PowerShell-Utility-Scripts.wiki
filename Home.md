@@ -73,7 +73,7 @@ $script:localizedData = Get-LocalizedData -DefaultUICulture 'en-US'
 > ResourceContainerFolder\MoreSpecificResourceFolder\en-US\MoreSpecificResource.Strings.psd1
 > ResourceContainerFolder\MoreSpecificResourceFolder\en-US\about_MoreSpecificResource.help.txt
 > ResourceContainerFolder\MoreSpecificResourceFolder\MoreSpecificResource.psm1
-> ResourceContainerFolder\MoreSpecificResourceFolder\MoreSpecificResource.data.psd1<br/>
+> ResourceContainerFolder\MoreSpecificResourceFolder\MoreSpecificResource.data.psd1  
 _.data.psd1 can be used to load required additional data or fields for the module when loaded_
 
 ### Examples of MoreSpecificResource.data.psd1:
