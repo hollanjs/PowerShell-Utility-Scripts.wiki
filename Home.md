@@ -27,11 +27,11 @@
 ## check out:
 ### from: .\NetworkingDsc\DSCResources\DSC_DnsServerAddress\DSC_DnsServerAddress.psm1
 
-`                                                 vv  .\NetworkingDsc\DSCResources  vv`
-`                               vv                      .\NetworkingDsc                      vv`
-`              vv                                      .\NetworkingDsc\Modules                                     vv`
+`                                                 vv  .\NetworkingDsc\DSCResources  vv`
+`                               vv                      .\NetworkingDsc                      vv`
+`              vv                                      .\NetworkingDsc\Modules                                     vv`
 `$modulePath = Join-Path -Path (Split-Path -Path (Split-Path -Path $PSScriptRoot -Parent) -Parent) -ChildPath 'Modules'  `
-              ==>  .\NetworkingDsc\Modules
+`              ==>  .\NetworkingDsc\Modules`
 
 
 
