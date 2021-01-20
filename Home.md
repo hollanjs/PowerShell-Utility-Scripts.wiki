@@ -44,22 +44,22 @@ Import-Module -Name (Join-Path -Path $modulePath -ChildPath (Join-Path -Path 'Ne
 </pre>
 
 <pre>
-`Import-Module -Name (Join-Path -Path $modulePath -ChildPath 'DscResource.Common')`
-`                    ==>  .\NetworkingDsc\Modules\DscResource.Common`
-`                    | imports the following module:`
-`                                                   | | |`
-`                                                   V V V `                
-`                      - Modules\DscResource.Common\0.9.3\DscResource.Common.psd1`
-`                      - Modules\DscResource.Common\0.9.3\DscResource.Common.psm1`
+Import-Module -Name (Join-Path -Path $modulePath -ChildPath 'DscResource.Common')
+                    ==>  .\NetworkingDsc\Modules\DscResource.Common
+                    | imports the following module:
+                                                   | | |
+                                                   V V V                 
+                      - Modules\DscResource.Common\0.9.3\DscResource.Common.psd1
+                      - Modules\DscResource.Common\0.9.3\DscResource.Common.psm1
 </pre>
 
 
 ### Import Localization Strings
 <pre>
-`$script:localizedData = Get-LocalizedData -DefaultUICulture 'en-US'`
-`                        | imports the following:`
-`                          - Modules\DscResource.Common\0.9.3\en-US\about_DscResource.Common.help.txt`
-`                          - Modules\DscResource.Common\0.9.3\en-US\DscResource.Common.strings.psd1`
+$script:localizedData = Get-LocalizedData -DefaultUICulture 'en-US'
+                        | imports the following:
+                          - Modules\DscResource.Common\0.9.3\en-US\about_DscResource.Common.help.txt
+                          - Modules\DscResource.Common\0.9.3\en-US\DscResource.Common.strings.psd1
 </pre>
 
 ***
